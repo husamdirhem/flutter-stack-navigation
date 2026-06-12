@@ -1,17 +1,92 @@
-# project1
+# Stack Navigation App
 
-A new Flutter project.
+A simple Flutter application that demonstrates navigation between screens using Navigator.push() and Navigator.pop().
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Project Description
 
-A few resources to get you started if this is your first Flutter project:
+This project demonstrates Stack Navigation in Flutter.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+The application contains two screens:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Home Screen
+- Detail Screen
+
+Users can navigate between screens using Flutter Navigator methods.
+
+---
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+
+---
+
+## Project Screenshots
+
+### Home Screen
+
+<img src="assets/screenshots/home.jpg" width="300">
+
+### Detail Screen
+
+<img src="assets/screenshots/detail.jpg" width="300">
+
+---
+
+## Features
+
+- Stack Navigation
+- Navigator.push()
+- Navigator.pop()
+- Material Design UI
+- Simple Flutter Structure
+
+---
+
+## Navigation Flow
+
+Home Screen
+      ↓
+Detail Screen
+      ↓
+Home Screen
+---
+
+## Code Example
+
+### Navigate To Detail Screen
+
+Navigator.push(
+  context,
+  MaterialPageRoute(
+    builder: (context) => const DetailScreen(),
+  ),
+);
+### Return To Home Screen
+
+Navigator.pop(context);
+---
+
+## Screens Explanation
+
+### Home Screen
+
+- Contains a button:
+  - Go To Detail Screen
+- Uses Navigator.push() to open Detail Screen.
+
+### Detail Screen
+
+- Contains a button:
+  - Back To Home
+- Uses Navigator.pop() to return to Home Screen.
+
+---
+
+## Author
+
+Husam Dirhem
